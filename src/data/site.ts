@@ -36,7 +36,7 @@ export const journey = [
   {
     when: 'Early days',
     title: 'Taking machines apart',
-    body: "Summers at my uncle's computer repair shop. At home, the bike, TV, microwave and washing machine were all fair game. I just had to see what was under the hood.",
+    body: "Summers at my uncle's computer repair shop. At home, the bike, TV, microwave and washing machine were all fair game. My first trade: buying cricket balls at ₹20 across town and selling them at ₹22, for ₹100 profit.",
   },
   {
     when: '2016',
