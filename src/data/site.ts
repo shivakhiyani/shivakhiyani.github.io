@@ -9,7 +9,7 @@ export const site = {
     'Marine engineer turned data product manager. I build institutional crypto market-data products at Lukka.',
   location: 'Boston, MA',
   email: 'khiyani.s@northeastern.edu',
-  heroImage: { src: '/images/portrait.jpg', alt: 'Shiva Khiyani outdoors under a blue sky', caption: 'Fig. 01 · Off the clock' },
+  heroImage: { src: '/images/portrait.jpg', alt: 'Shiva Khiyani outdoors under a blue sky' },
 };
 
 export const socials = [
@@ -51,10 +51,10 @@ export const journey = [
   {
     when: '2022',
     title: 'MS Industrial Engineering, Northeastern',
-    body: 'Made the pivot to data, then joined Lukka as a Data Analyst building ETL pipelines, KPI dashboards and crypto-index workflows.',
+    body: 'Made the pivot from ships to data.',
   },
   {
-    when: '2025',
+    when: '2022 – 2025',
     title: 'Technical Business Analyst @ Lukka',
     body: 'Turned business requirements into specs for institutional market-data products, and automated delivery end to end with AI agents.',
   },
