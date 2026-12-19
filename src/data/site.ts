@@ -1,5 +1,5 @@
 // Single source of truth for profile content. Edit here, not in the pages.
-// Sourced from resume (Dec 2026). TODO: cross-check against LinkedIn.
+// Sourced from resume (Dec 2026) and Shiva's own notes.
 
 export const site = {
   name: 'Shiva Khiyani',
@@ -47,7 +47,7 @@ export const journey: { when: string; title: string; body: string; link?: { href
   {
     when: 'The rabbit hole',
     title: 'Discovered blockchain',
-    body: 'Started experimenting, fascinated by the security, speed and trustless nature of the technology. Went a little degen along the way: ICOs, NFTs and a lot of interesting stories.',
+    body: 'Started experimenting, fascinated by the security, speed and trustless nature of the technology.',
   },
   {
     when: '2022',
@@ -190,7 +190,7 @@ export const earlyDays = [
 
 export const beyond = [
   { title: 'Life at sea', body: 'I worked on 100+ machines, from firefighting systems and boiler plants to generators and pumps. Electrical or mechanical, mid-ocean you think fast, adapt and fix it yourself. Lots of DIY stories from those years.' },
-  { title: 'Crypto, early', body: 'Security, speed and trustlessness hooked me, so I jumped in: arbitrage, yield farming, NFT trading and some wild conferences. Decentralization is still what drives me.' },
+  { title: 'Crypto, early', body: 'Went a little degen: ICOs, arbitrage, yield farming, NFT trading and some wild conferences. Plenty of stories, and decentralization still drives me.' },
   { title: 'Lost keys, found owner', body: "A cyclist dropped their keys and rode off before I could catch up. The key holder had a library card, so I spent 30 minutes on the library's website finding the name behind the card number, found the owner on LinkedIn and reached out to return the keys." },
   { title: 'Thrill & adventure', body: 'F1, go-karting and surfing. Anything with speed, a little risk and something new to learn.' },
 ];

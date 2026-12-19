@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { site, socials } from '../data/site';
+import { site } from '../data/site';
 const open = [
   'Crypto market data and data products',
   'AI agents in product and engineering delivery',
@@ -21,8 +21,7 @@ const open = [
         <ul>{open.map((o) => <li>{o}</li>)}</ul>
       </div>
       <div>
-        <h2>Elsewhere</h2>
-        <ul>{socials.filter((s) => s.label !== 'Email').map((s) => <li><a href={s.href}>{s.label} ↗</a></li>)}</ul>
+        <h2>Where</h2>
         <p class="muted">Based in {site.location}. Open to remote work.</p>
       </div>
     </div>

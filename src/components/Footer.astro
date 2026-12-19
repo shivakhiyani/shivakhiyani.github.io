@@ -1,11 +1,14 @@
 ---
 import { site, socials } from '../data/site';
+const onContact = Astro.url.pathname.startsWith('/contact');
 ---
 <footer class="wrap">
-  <div>
-    <p class="big">Let's build something.</p>
-    <a class="mail" href={`mailto:${site.email}`}>{site.email}</a>
-  </div>
+  {!onContact && (
+    <div>
+      <p class="big">Let's build something.</p>
+      <a class="mail" href={`mailto:${site.email}`}>{site.email}</a>
+    </div>
+  )}
   <div class="row">
     <nav aria-label="Social">
       {socials.map((s) => <a href={s.href} rel="me">{s.label}</a>)}

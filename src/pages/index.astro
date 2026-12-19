@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import ProjectCard from '../components/ProjectCard.astro';
-import { site, socials, stats, journey, projects, beyond } from '../data/site';
+import { site, stats, journey, projects, beyond } from '../data/site';
 
 const featured = projects.filter((p) => p.featured).slice(0, 3);
 ---
@@ -12,24 +12,20 @@ const featured = projects.filter((p) => p.featured).slice(0, 3);
       <h1>{site.tagline[0]} <em>{site.tagline[1]}.</em></h1>
       <p class="lede">
         Curious by nature, I watch how things work, take problems apart and put them back together better. That curiosity
-        took me from ship engines in the middle of the ocean to the market data institutions trade on,
-        as a Data Product Manager at Lukka.
+        took me from ship engines in the middle of the ocean to the market data institutions trade on.
       </p>
       <ul class="stats">
         {stats.map((s) => (
           <li><strong>{s.value}</strong><span>{s.label}</span></li>
         ))}
       </ul>
-      <nav class="socials" aria-label="Social">
-        {socials.map((s) => <a href={s.href}>{s.label} ↗</a>)}
-      </nav>
     </div>
     <figure>
       <img src={site.heroImage.src} alt={site.heroImage.alt} width="1000" height="1250" fetchpriority="high" />
     </figure>
   </section>
 
-  <section class="section wrap">
+  <section class="section wrap" id="journey">
     <p class="eyebrow"><span class="num">01</span> Journey</p>
     <div class="section-head"><h2>Same curiosity, different engine rooms.</h2></div>
     <ol class="timeline">
@@ -83,13 +79,10 @@ const featured = projects.filter((p) => p.featured).slice(0, 3);
     padding-block: clamp(3rem, 8vw, 7rem);
   }
   h1 em { font-style: italic; color: var(--accent-ink); }
-  .stats { list-style: none; padding: 0; margin: 2.5rem 0 2rem; display: flex; flex-wrap: wrap; gap: 2.5rem; }
+  .stats { list-style: none; padding: 0; margin: 2.5rem 0 0; display: flex; flex-wrap: wrap; gap: 2.5rem; }
   .stats li { display: grid; gap: 0.2rem; }
   .stats strong { font: 500 1.75rem/1 var(--font-display); }
   .stats span { font: 0.75rem var(--font-mono); color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
-  .socials { display: flex; flex-wrap: wrap; gap: 1.25rem; font: 500 0.875rem var(--font-mono); }
-  .socials a { text-decoration: none; color: var(--muted); }
-  .socials a:hover { color: var(--accent-ink); }
 
   figure { margin: 0; }
   figure img {
