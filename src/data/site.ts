@@ -51,7 +51,7 @@ export const journey = [
   {
     when: '2022',
     title: 'MS Industrial Engineering, Northeastern',
-    body: 'Made the pivot from ships to data.',
+    body: 'Came to Boston to learn and got involved with the Boston Blockchain Association. Industrial engineering felt easy, even a little boring, so I took on hard graduate CS classes: data mining, database management and algorithms.',
   },
   {
     when: '2022 – 2025',
