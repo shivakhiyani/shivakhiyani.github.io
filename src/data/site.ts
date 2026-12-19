@@ -182,6 +182,8 @@ export const earlyDays = [
   { title: 'The repair shop', body: "Summer assistant at my uncle's computer and printer repair shop: fixing hardware and software problems and assembling PCs." },
   { title: 'Under the hood', body: 'Bike, computer, microwave, TV, washing machine. If it had screws, I opened it up to see how it worked.' },
   { title: 'Driving at 14', body: 'Taught myself to drive a car at 14.' },
+  { title: 'First trades', body: "Logged into my dad's trading account and started trading stocks while I was still in school." },
+  { title: 'First arbitrage', body: 'A shop near home sold cricket balls for ₹25; one 5 km away sold them for ₹20. I bought 50 at ₹20, sold them at ₹22 and made my first ₹100 profit.' },
   { title: 'The free pizza', body: 'Spotted a bug in a pizza website and ordered a free pizza. My first bug hunt.' },
 ];
 
