@@ -6,7 +6,7 @@ export const site = {
   role: 'Data Product Manager @ Lukka',
   tagline: ['From engine rooms', 'to order books'],
   description:
-    'Marine engineer turned data product manager. I build institutional crypto market-data products at Lukka.',
+    'From engine rooms to order books. Marine engineer turned Data Product Manager at Lukka, building the market data institutions trade on.',
   location: 'Boston, MA',
   email: 'khiyani.s@northeastern.edu',
   heroImage: { src: '/images/portrait.jpg', alt: 'Shiva Khiyani outdoors under a blue sky' },
