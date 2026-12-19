@@ -1,0 +1,15 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostList from '../../components/PostList.astro';
+import { getPosts } from '../../lib/posts';
+const posts = await getPosts();
+---
+<Base title="Writing" description="Notes on crypto markets, data engineering, and where technology meets finance.">
+  <section class="wrap page">
+    <p class="eyebrow"><span class="num">●</span> Writing · <a href="/rss.xml">RSS</a></p>
+    <h1>Notes on markets and data.</h1>
+    <p class="lede">Crypto market structure, data engineering, and where technology meets finance.</p>
+    <PostList posts={posts} />
+  </section>
+</Base>
+<style>.page { padding-block: clamp(3rem, 8vw, 6rem); } .lede { margin-bottom: 3rem; }</style>

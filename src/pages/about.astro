@@ -1,0 +1,47 @@
+---
+import Base from '../layouts/Base.astro';
+import { site, skills } from '../data/site';
+---
+<Base title="About" description="From marine engineer to crypto data engineer: the long version.">
+  <section class="wrap page">
+    <div class="head">
+      <div>
+        <p class="eyebrow"><span class="num">●</span> About</p>
+        <h1>The long version.</h1>
+      </div>
+      <img src="/images/profile.jpg" alt={`Portrait of ${site.name}`} width="300" height="214" />
+    </div>
+
+    <div class="prose">
+      <p class="lede">
+        A self-driven technologist whose path runs from assembling computers, to ship engine rooms,
+        to building crypto data products.
+      </p>
+      <p>I started by taking apart computers as a teenager. I didn't always know how to put them back together, but I was always curious about how things worked. That same mindset led me to the high seas, where I worked as a marine engineer keeping massive ship engines running across oceans.</p>
+      <p>Beneath the engine grease, my interest in systems, especially decentralized ones, kept growing. I discovered Bitcoin in its early days and was fascinated not just by the asset but by the architecture. That rabbit hole led to trading, investing, and eventually a complete pivot: I began studying computer science, data systems, and blockchain technology.</p>
+      <p>Over the last few years I've moved fully into tech as a crypto data engineer, building the pipelines that power digital asset analytics. From ETL flows for real-time exchange data to dashboards tracking liquidity, I work where markets meet infrastructure.</p>
+      <p>I still love complexity, mechanical or mathematical. These days the engine rooms I work in are made of code, APIs and blockchains.</p>
+    </div>
+
+    <h2>Toolkit</h2>
+    <dl class="skills">
+      {skills.map((s) => (
+        <div>
+          <dt>{s.group}</dt>
+          <dd>{s.items.map((i) => <span class="chip">{i}</span>)}</dd>
+        </div>
+      ))}
+    </dl>
+  </section>
+</Base>
+<style>
+  .page { padding-block: clamp(3rem, 8vw, 6rem); }
+  .head { display: flex; justify-content: space-between; align-items: end; gap: 2rem; flex-wrap: wrap; margin-bottom: 3rem; }
+  .head img { width: 12rem; aspect-ratio: 1; object-fit: cover; object-position: center 30%; border-radius: 50%; filter: grayscale(1); }
+  h2 { margin-top: 4rem; }
+  .skills { display: grid; gap: 1.25rem; margin: 0; }
+  .skills div { display: grid; grid-template-columns: 12rem 1fr; gap: 1rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+  dt { font: 500 0.8125rem var(--font-mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); padding-top: 0.3rem; }
+  dd { margin: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  @media (max-width: 40rem) { .skills div { grid-template-columns: 1fr; } }
+</style>

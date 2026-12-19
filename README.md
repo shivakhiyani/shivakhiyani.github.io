@@ -1,16 +1,13 @@
-# My Personal Website
+# shivakhiyani.github.io
 
-This is my personal website hosted on GitHub Pages.
+Personal site built with [Astro](https://astro.build), deployed to GitHub Pages by GitHub Actions.
 
-## Files
+```sh
+npm install
+npm run dev      # http://localhost:4321
+npm run build    # outputs to dist/
+```
 
-- `index.html` - Main HTML file
-- `style.css` - CSS stylesheet
-
-## Local Development
-
-To run this website locally, simply open `index.html` in your web browser.
-
-## Deployment
-
-This website is automatically deployed to GitHub Pages at: https://shivakhiyani.github.io 
+- **Profile content** (timeline, projects, skills, links): `src/data/site.ts`
+- **Blog posts**: add a Markdown file to `src/content/blog/` with `title`, `description`, `date`, `category` (and optionally `draft: true`)
+- **Design tokens** (colors, fonts, spacing, dark mode): `src/styles/global.css`

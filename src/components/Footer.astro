@@ -1,0 +1,26 @@
+---
+import { site, socials } from '../data/site';
+---
+<footer class="wrap">
+  <div>
+    <p class="big">Let's build something.</p>
+    <a class="mail" href={`mailto:${site.email}`}>{site.email}</a>
+  </div>
+  <div class="row">
+    <nav aria-label="Social">
+      {socials.map((s) => <a href={s.href} rel="me">{s.label}</a>)}
+      <a href="/rss.xml">RSS</a>
+    </nav>
+    <span>© {new Date().getFullYear()} {site.name}</span>
+  </div>
+</footer>
+
+<style>
+  footer { border-top: 1px solid var(--line); padding-block: 4rem 2.5rem; display: grid; gap: 3rem; }
+  .big { font: 500 clamp(2rem, 5vw, 3.5rem)/1.1 var(--font-display); margin: 0 0 0.75rem; letter-spacing: -0.02em; }
+  .mail { font-family: var(--font-mono); color: var(--accent-ink); }
+  .row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; font: 0.8125rem var(--font-mono); color: var(--muted); }
+  nav { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+  nav a { text-decoration: none; }
+  nav a:hover { color: var(--text); }
+</style>
