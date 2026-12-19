@@ -32,11 +32,12 @@ export const stats = [
   { value: '2 wks → 6 hrs', label: 'delivery with AI agents' },
 ];
 
-export const journey = [
+export const journey: { when: string; title: string; body: string; link?: { href: string; label: string } }[] = [
   {
     when: 'Early days',
     title: 'Taking machines apart',
     body: "Summers at my uncle's computer repair shop. At home, the bike, TV, microwave and washing machine were all fair game. My first arbitrage: buying cricket balls at ₹20 across town and selling them at ₹22, for ₹100 profit.",
+    link: { href: '/about/#early-days', label: 'More early stories' },
   },
   {
     when: '2016',

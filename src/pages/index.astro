@@ -39,6 +39,7 @@ const featured = projects.filter((p) => p.featured).slice(0, 3);
           <div>
             <h3>{j.title}</h3>
             <p>{j.body}</p>
+            {j.link && <a class="more tl-link" href={j.link.href}>{j.link.label} →</a>}
           </div>
         </li>
       ))}
@@ -127,6 +128,7 @@ const featured = projects.filter((p) => p.featured).slice(0, 3);
   .timeline li:last-child { border-bottom: 1px solid var(--line); }
   .when { font: 500 0.8125rem var(--font-mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent-ink); padding-top: 0.35rem; }
   .timeline h3 { margin-bottom: 0.35rem; }
+  .tl-link { display: inline-block; margin-top: 0.6rem; color: var(--accent-ink); }
   .timeline p { margin: 0; color: var(--muted); max-width: var(--prose); }
 
   .places { margin: 0; font: 500 0.8125rem var(--font-mono); color: var(--muted); letter-spacing: 0.04em; }

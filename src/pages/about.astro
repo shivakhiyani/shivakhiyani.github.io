@@ -20,7 +20,7 @@ import { site, skills, earlyDays } from '../data/site';
       <p>I've always needed to know how things work. I wasn't always trying to fix something. I just wanted to see what was under the hood, watch how it worked, and learn. A few early experiments:</p>
     </div>
 
-    <ul class="early">
+    <ul class="early" id="early-days">
       {earlyDays.map((e) => (
         <li class="card"><h3>{e.title}</h3><p>{e.body}</p></li>
       ))}
@@ -52,6 +52,7 @@ import { site, skills, earlyDays } from '../data/site';
   .page { padding-block: clamp(3rem, 8vw, 6rem); }
   .head { display: flex; justify-content: space-between; align-items: end; gap: 2rem; flex-wrap: wrap; margin-bottom: 3rem; }
   .head img { width: 12rem; aspect-ratio: 1; object-fit: cover; object-position: center 25%; border-radius: 50%; }
+  .early { scroll-margin-top: 2rem; }
   .early { list-style: none; padding: 0; margin: 2rem 0 2.5rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; max-width: var(--prose); }
   .early .card { padding: 1.25rem 1.4rem; }
   .early h3 { font-size: 1.125rem; margin-bottom: 0.35rem; }
