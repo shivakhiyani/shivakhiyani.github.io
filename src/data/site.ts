@@ -56,7 +56,7 @@ export const journey = [
   {
     when: '2022 – 2025',
     title: 'Technical Business Analyst @ Lukka',
-    body: 'Turned business requirements into specs for institutional market-data products, and automated delivery end to end with AI agents.',
+    body: 'Solved complex data and engineering problems for institutional market-data products. Knowing trading and derivatives data helped me spot problems early, then learn and build: cloud workflows, automated monitoring and testing, and a streamlined SDLC with AI agents. Small steps, focused on continuous improvement.',
   },
   {
     when: 'Now',
