@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
+const open = [
+  'Crypto market data and data products',
+  'AI agents in product and engineering delivery',
+  'Tokenization and real-world assets',
+  'Career switches from engineering into tech',
+];
+---
+<Base title="Contact" description={`Get in touch with ${site.name}.`}>
+  <section class="wrap page">
+    <p class="eyebrow"><span class="num">●</span> Contact</p>
+    <h1>Say hello.</h1>
+    <p class="lede">I'm always happy to hear about new opportunities and collaborations, or just to connect with people building in this space.</p>
+    <a class="mail" href={`mailto:${site.email}`}>{site.email} →</a>
+
+    <div class="cols">
+      <div>
+        <h2>Happy to talk about</h2>
+        <ul>{open.map((o) => <li>{o}</li>)}</ul>
+      </div>
+      <div>
+        <h2>Where</h2>
+        <p class="muted">Based in {site.location}. Open to remote work.</p>
+      </div>
+    </div>
+  </section>
+</Base>
+<style>
+  .page { padding-block: clamp(3rem, 8vw, 6rem); }
+  .mail { display: inline-block; margin: 1.5rem 0 4rem; font: 500 clamp(1.25rem, 3vw, 2rem) var(--font-display); color: var(--accent-ink); }
+  .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 3rem; border-top: 1px solid var(--line); padding-top: 3rem; }
+  h2 { font-size: 1.5rem; }
+  ul { padding-left: 1.1rem; color: var(--muted); }
+  li { margin-bottom: 0.5rem; }
+  .muted { color: var(--muted); font-size: 0.9375rem; }
+</style>

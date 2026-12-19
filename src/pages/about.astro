@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import { site, skills, earlyDays } from '../data/site';
+---
+<Base title="About" description="From taking machines apart to ship engine rooms to data product management: the long version.">
+  <section class="wrap page">
+    <div class="head">
+      <div>
+        <p class="eyebrow"><span class="num">●</span> About</p>
+        <h1>The long version.</h1>
+      </div>
+      <img src="/images/portrait.jpg" alt={`Portrait of ${site.name}`} width="1000" height="1250" />
+    </div>
+
+    <div class="prose">
+      <p class="lede">
+        A self-driven technologist whose path runs from taking machines apart, to ship engine rooms,
+        to managing crypto market-data products.
+      </p>
+      <p>I've always needed to know how things work. I wasn't always trying to fix something. I just wanted to see what was under the hood, watch how it worked, and learn. A few early experiments:</p>
+    </div>
+
+    <ul class="early" id="early-days">
+      {earlyDays.map((e) => (
+        <li class="card"><h3>{e.title}</h3><p>{e.body}</p></li>
+      ))}
+    </ul>
+
+    <div class="prose">
+      <p>That same mindset led me to the high seas, where I worked as a marine engineer keeping massive ship engines running across oceans.</p>
+      <figure class="sea">
+        <img src="/images/ship.jpg" alt="A crude oil tanker at anchor on calm water" width="600" height="450" loading="lazy" />
+        <figcaption>Where it started: life in the engine room</figcaption>
+      </figure>
+      <p>From there came blockchain, a master's at Northeastern and Lukka, where I'm now a Data Product Manager. The full path is in <a href="/#journey">my journey</a>, and what I've shipped is on <a href="/projects/">my work page</a>.</p>
+      <p>I still love complexity, mechanical or mathematical. These days the engine rooms I work in are made of code, APIs and blockchains.</p>
+    </div>
+
+    <h2>Toolkit</h2>
+    <dl class="skills">
+      {skills.map((s) => (
+        <div>
+          <dt>{s.group}</dt>
+          <dd>{s.items.map((i) => <span class="chip">{i}</span>)}</dd>
+        </div>
+      ))}
+    </dl>
+  </section>
+</Base>
+<style>
+  .page { padding-block: clamp(3rem, 8vw, 6rem); }
+  .head { display: flex; justify-content: space-between; align-items: end; gap: 2rem; flex-wrap: wrap; margin-bottom: 3rem; }
+  .head img { width: 12rem; aspect-ratio: 1; object-fit: cover; object-position: center 25%; border-radius: 50%; }
+  .early { scroll-margin-top: 2rem; }
+  .early { list-style: none; padding: 0; margin: 2rem 0 2.5rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; max-width: var(--prose); }
+  .early .card { padding: 1.25rem 1.4rem; }
+  .early h3 { font-size: 1.125rem; margin-bottom: 0.35rem; }
+  .early p { margin: 0; color: var(--muted); font-size: 0.9375rem; }
+  .sea { margin: 2.5rem 0; }
+  .sea img { width: 100%; border-radius: var(--radius); }
+  .sea figcaption { font: 0.75rem var(--font-mono); color: var(--muted); margin-top: 0.75rem; }
+  h2 { margin-top: 4rem; }
+  .skills { display: grid; gap: 1.25rem; margin: 0; }
+  .skills div { display: grid; grid-template-columns: 12rem 1fr; gap: 1rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+  dt { font: 500 0.8125rem var(--font-mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); padding-top: 0.3rem; }
+  dd { margin: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  @media (max-width: 40rem) { .skills div { grid-template-columns: 1fr; } }
+</style>

@@ -1,0 +1,128 @@
+@import '@fontsource-variable/fraunces';
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/jetbrains-mono';
+
+/* ---------- Design tokens ---------- */
+:root {
+  --bg: #fbfaf7;
+  --surface: #ffffff;
+  --text: #141414;
+  --muted: #5f5f5a;
+  --line: #e4e2dc;
+  --accent: #e8800c; /* Bitcoin orange, used sparingly */
+  --accent-ink: #b45f00;
+
+  --font-display: 'Fraunces Variable', Georgia, serif;
+  --font-body: 'Inter Variable', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+
+  --max: 72rem;
+  --prose: 42rem;
+  --radius: 10px;
+  --space: clamp(4rem, 9vw, 8rem);
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --bg: #0e0e0d;
+  --surface: #171715;
+  --text: #ecebe6;
+  --muted: #9b9a93;
+  --line: #2a2a27;
+  --accent: #f7931a;
+  --accent-ink: #f7a64a;
+  color-scheme: dark;
+}
+
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 400 1.0625rem/1.65 var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.2s, color 0.2s;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 0.2em; }
+a:hover { text-decoration-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.5em;
+}
+h1 { font-size: clamp(2.75rem, 7vw, 5.5rem); }
+h2 { font-size: clamp(2rem, 4vw, 3rem); }
+h3 { font-size: 1.375rem; }
+
+.wrap { width: min(100% - 2.5rem, var(--max)); margin-inline: auto; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--surface); padding: 0.5rem 1rem; z-index: 10; }
+
+/* Small all-caps labels: "01 — JOURNEY" */
+.eyebrow {
+  font: 500 0.75rem/1 var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+.eyebrow .num { color: var(--accent-ink); }
+
+.section { padding-block: var(--space); border-top: 1px solid var(--line); }
+.section-head { display: flex; justify-content: space-between; align-items: end; gap: 1rem; flex-wrap: wrap; margin-bottom: 3rem; }
+.section-head h2 { margin: 0; max-width: 20ch; }
+.lede { font-size: 1.25rem; color: var(--muted); max-width: var(--prose); }
+.more { font: 500 0.875rem var(--font-mono); text-decoration: none; }
+.more:hover { color: var(--accent-ink); }
+
+.chip {
+  display: inline-block;
+  font: 500 0.75rem/1 var(--font-mono);
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.75rem;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.card:hover { border-color: var(--muted); }
+
+.grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); }
+
+/* ---------- Prose (blog posts) ---------- */
+.prose { max-width: var(--prose); }
+.prose h2 { font-size: 1.75rem; margin-top: 2.5em; }
+.prose h3 { margin-top: 2em; }
+.prose p, .prose ul, .prose ol { margin: 0 0 1.25em; }
+.prose li { margin-bottom: 0.5em; }
+.prose a { text-decoration-color: var(--accent); }
+.prose blockquote { margin: 2em 0; padding-left: 1.25rem; border-left: 2px solid var(--accent); color: var(--muted); font-style: italic; }
+.prose code { font: 0.9em var(--font-mono); }
+.prose pre { padding: 1.25rem; border-radius: var(--radius); overflow-x: auto; border: 1px solid var(--line); }
+
+/* Shiki dual themes */
+:root[data-theme='dark'] .astro-code,
+:root[data-theme='dark'] .astro-code span {
+  color: var(--shiki-dark) !important;
+  background-color: var(--shiki-dark-bg) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}

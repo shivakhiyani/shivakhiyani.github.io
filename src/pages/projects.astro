@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import { projects } from '../data/site';
+const tags = ['All', ...new Set(projects.map((p) => p.tag))];
+---
+<Base title="Work" description="Data products, pipelines and AI workflows for crypto markets.">
+  <section class="wrap page">
+    <p class="eyebrow"><span class="num">●</span> Selected work</p>
+    <h1>Things I've shipped.</h1>
+    <p class="lede">Market-data products, pipelines and AI-automated delivery, mostly for institutional crypto markets.</p>
+    <div class="filters" role="group" aria-label="Filter projects">
+      {tags.map((t, i) => <button type="button" data-filter={t} aria-pressed={i === 0 ? 'true' : 'false'}>{t}</button>)}
+    </div>
+    <div class="grid" id="projects">{projects.map((p) => <ProjectCard project={p} detailed />)}</div>
+  </section>
+</Base>
+
+<script>
+  const buttons = document.querySelectorAll<HTMLButtonElement>('[data-filter]');
+  const cards = document.querySelectorAll<HTMLElement>('#projects [data-tag]');
+  buttons.forEach((btn) =>
+    btn.addEventListener('click', () => {
+      const f = btn.dataset.filter;
+      buttons.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+      cards.forEach((c) => (c.hidden = f !== 'All' && c.dataset.tag !== f));
+    }),
+  );
+</script>
+
+<style>
+  .page { padding-block: clamp(3rem, 8vw, 6rem); }
+  .filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 2.5rem 0 2rem; }
+  button { font: 500 0.8125rem var(--font-mono); padding: 0.5rem 0.9rem; border-radius: 999px; border: 1px solid var(--line); background: none; color: var(--muted); cursor: pointer; }
+  button:hover { color: var(--text); border-color: var(--muted); }
+  button[aria-pressed='true'] { background: var(--text); color: var(--bg); border-color: var(--text); }
+  [hidden] { display: none !important; }
+</style>

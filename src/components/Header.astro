@@ -1,0 +1,38 @@
+---
+import { nav, site } from '../data/site';
+const path = Astro.url.pathname;
+---
+<header class="wrap">
+  <a class="brand" href="/">{site.name}</a>
+  <nav aria-label="Main">
+    {nav.map((n) => (
+      <a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}</a>
+    ))}
+    <button id="theme" type="button" aria-label="Toggle dark mode">
+      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" /></svg>
+    </button>
+  </nav>
+</header>
+
+<script>
+  document.getElementById('theme')?.addEventListener('click', () => {
+    const root = document.documentElement;
+    const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    root.dataset.theme = next;
+    localStorage.setItem('theme', next);
+  });
+</script>
+
+<style>
+  header { display: flex; justify-content: space-between; align-items: center; padding-block: 1.5rem; gap: 1rem; }
+  .brand { font: 500 1.125rem var(--font-display); text-decoration: none; letter-spacing: -0.01em; }
+  nav { display: flex; align-items: center; gap: clamp(0.9rem, 2.5vw, 2rem); }
+  nav a { font: 500 0.8125rem var(--font-mono); text-transform: uppercase; letter-spacing: 0.08em; text-decoration: none; color: var(--muted); }
+  nav a:hover, nav a[aria-current] { color: var(--text); }
+  nav a[aria-current] { text-decoration: underline; text-decoration-color: var(--accent); }
+  button { background: none; border: 0; color: var(--muted); cursor: pointer; padding: 0.25rem; display: grid; }
+  button:hover { color: var(--accent); }
+  @media (max-width: 34rem) {
+    header { flex-direction: column; align-items: flex-start; }
+  }
+</style>

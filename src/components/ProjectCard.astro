@@ -1,0 +1,22 @@
+---
+import type { Project } from '../data/site';
+interface Props { project: Project; detailed?: boolean }
+const { project: p, detailed = false } = Astro.props;
+---
+<article class="card" data-tag={p.tag}>
+  <span class="tag">{p.tag}</span>
+  <h3>{p.href ? <a href={p.href}>{p.title} ↗</a> : p.title}</h3>
+  <p>{p.summary}</p>
+  {detailed && <ul class="points">{p.points.map((pt) => <li>{pt}</li>)}</ul>}
+  <ul class="stack">{p.stack.map((s) => <li class="chip">{s}</li>)}</ul>
+</article>
+
+<style>
+  article { display: flex; flex-direction: column; }
+  .tag { font: 500 0.75rem var(--font-mono); text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-ink); margin-bottom: 1rem; }
+  h3 a { text-decoration: none; }
+  p { color: var(--muted); margin: 0 0 1.25rem; }
+  .points { margin: 0 0 1.25rem; padding-left: 1.1rem; color: var(--muted); font-size: 0.9375rem; }
+  .points li { margin-bottom: 0.35rem; }
+  .stack { list-style: none; padding: 0; margin: auto 0 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+</style>
