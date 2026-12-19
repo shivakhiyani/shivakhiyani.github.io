@@ -4,11 +4,11 @@ import ProjectCard from '../components/ProjectCard.astro';
 import { projects } from '../data/site';
 const tags = ['All', ...new Set(projects.map((p) => p.tag))];
 ---
-<Base title="Work" description="Data pipelines, research tools and ML systems for crypto markets.">
+<Base title="Work" description="Data products, pipelines and AI workflows for crypto markets.">
   <section class="wrap page">
     <p class="eyebrow"><span class="num">●</span> Selected work</p>
-    <h1>Things I've built.</h1>
-    <p class="lede">Data pipelines, research tooling and ML systems, mostly for digital asset markets.</p>
+    <h1>Things I've shipped.</h1>
+    <p class="lede">Market-data products, pipelines and AI-automated delivery, mostly for institutional crypto markets.</p>
     <div class="filters" role="group" aria-label="Filter projects">
       {tags.map((t, i) => <button type="button" data-filter={t} aria-pressed={i === 0 ? 'true' : 'false'}>{t}</button>)}
     </div>

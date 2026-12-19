@@ -9,7 +9,6 @@ import { site, socials } from '../data/site';
   <div class="row">
     <nav aria-label="Social">
       {socials.map((s) => <a href={s.href} rel="me">{s.label}</a>)}
-      <a href="/rss.xml">RSS</a>
     </nav>
     <span>© {new Date().getFullYear()} {site.name}</span>
   </div>
