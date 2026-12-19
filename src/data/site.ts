@@ -45,8 +45,8 @@ export const journey = [
   },
   {
     when: 'The rabbit hole',
-    title: 'Discovered Bitcoin',
-    body: 'Fascinated not just by the asset but by the architecture. That led to trading, investing and DeFi research.',
+    title: 'Discovered blockchain',
+    body: 'Started experimenting, fascinated by the security, speed and trustless nature of the technology. Went a little degen along the way: ICOs, NFTs and a lot of interesting stories.',
   },
   {
     when: '2022',
@@ -179,7 +179,7 @@ export const skills = [
 
 export const beyond = [
   { title: 'Life at sea', body: 'Years in ship engine rooms taught me to respect complex systems and stay calm when they fail.' },
-  { title: 'Bitcoin, early', body: 'I came for the asset and stayed for the architecture. Decentralization is still what drives me.' },
+  { title: 'Blockchain, early', body: 'Security, speed and trustlessness hooked me. Decentralization is still what drives me.' },
   { title: 'Markets', body: 'Trading and investing are how I test ideas about market structure against reality.' },
 ];
 
