@@ -191,7 +191,7 @@ export const earlyDays = [
 export const beyond = [
   { title: 'Life at sea', body: 'I worked on 100+ machines, from firefighting systems and boiler plants to generators and pumps. Electrical or mechanical, mid-ocean you think fast, adapt and fix it yourself. Lots of DIY stories from those years.' },
   { title: 'Crypto, early', body: 'Security, speed and trustlessness hooked me, so I jumped in: arbitrage, yield farming, NFT trading and some wild conferences. Decentralization is still what drives me.' },
-  { title: 'Lost keys, found owner', body: "A cyclist dropped their keys and rode off before I could catch up. The key holder had a library card, so I spent 30 minutes on the library's website matching the card number to a name, found the owner on LinkedIn and reached out to return the keys." },
+  { title: 'Lost keys, found owner', body: "A cyclist dropped their keys and rode off before I could catch up. The key holder had a library card, so I spent 30 minutes on the library's website finding the name behind the card number, found the owner on LinkedIn and reached out to return the keys." },
   { title: 'Thrill & adventure', body: 'F1, go-karting and surfing. Anything with speed, a little risk and something new to learn.' },
 ];
 
