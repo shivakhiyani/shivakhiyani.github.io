@@ -35,7 +35,7 @@ export const stats = [
 export const journey = [
   {
     when: 'Early days',
-    title: 'Taking computers apart',
+    title: 'Taking machines apart',
     body: 'Not always knowing how to put them back together, but always curious about how things worked.',
   },
   {
@@ -182,3 +182,27 @@ export const beyond = [
   { title: 'Bitcoin, early', body: 'I came for the asset and stayed for the architecture. Decentralization is still what drives me.' },
   { title: 'Markets', body: 'Trading and investing are how I test ideas about market structure against reality.' },
 ];
+
+// 2026 travel log. Add `image` to a stop to show a photo on its card.
+export type Trip = { when: string; place: string; note: string; image?: { src: string; alt: string } };
+export const travel: { year: string; trips: Trip[] } = {
+  year: '2026',
+  trips: [
+    { when: 'Jan', place: 'Goa, India', note: 'Started the year in India, on the beaches of Goa.' },
+    {
+      when: 'Feb',
+      place: 'Colorado',
+      note: 'Denver, hot springs and snowshoeing in the Rockies.',
+      image: { src: '/images/travel/colorado.jpg', alt: 'Shiva snowshoeing on a snowy ridge with mountains behind' },
+    },
+    {
+      when: 'Apr',
+      place: 'Europe',
+      note: 'Spring in Europe, including the Atlantic coast of Portugal.',
+      image: { src: '/images/travel/europe.jpg', alt: 'The Atlantic coastline of Portugal under a blue sky' },
+    },
+    { when: 'May', place: 'Maine & New York', note: 'New England coast, then the city.' },
+    { when: 'Fall', place: 'Austin, Texas', note: 'Autumn in Austin.' },
+    { when: 'Dec', place: 'San Diego', note: 'Closing out the year on the Pacific.' },
+  ],
+};
