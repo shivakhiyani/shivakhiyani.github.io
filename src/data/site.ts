@@ -179,7 +179,7 @@ export const skills = [
 
 export const beyond = [
   { title: 'Life at sea', body: 'I worked on 100+ machines, from firefighting systems and boiler plants to generators and pumps. Electrical or mechanical, mid-ocean you think fast, adapt and fix it yourself. Lots of DIY stories from those years.' },
-  { title: 'Blockchain, early', body: 'Security, speed and trustlessness hooked me. Decentralization is still what drives me.' },
+  { title: 'Crypto, early', body: 'Security, speed and trustlessness hooked me, so I jumped in: arbitrage, yield farming, NFT trading and some wild conferences. Decentralization is still what drives me.' },
   { title: 'Markets', body: 'Trading and investing are how I test ideas about market structure against reality.' },
 ];
 
