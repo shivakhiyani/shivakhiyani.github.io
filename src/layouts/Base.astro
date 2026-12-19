@@ -5,7 +5,7 @@ import Footer from '../components/Footer.astro';
 import { site } from '../data/site';
 
 interface Props { title?: string; description?: string; image?: string }
-const { title, description = site.description, image = '/images/ship.jpg' } = Astro.props;
+const { title, description = site.description, image = '/images/portrait.jpg' } = Astro.props;
 const fullTitle = title ? `${title} · ${site.name}` : `${site.name} · ${site.role}`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL(image, Astro.site);

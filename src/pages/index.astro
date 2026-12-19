@@ -27,7 +27,7 @@ const latest = (await getPosts()).slice(0, 3);
       </nav>
     </div>
     <figure>
-      <img src={site.heroImage.src} alt={site.heroImage.alt} />
+      <img src={site.heroImage.src} alt={site.heroImage.alt} width="1000" height="1250" fetchpriority="high" />
       <figcaption>{site.heroImage.caption}</figcaption>
     </figure>
   </section>
@@ -101,7 +101,7 @@ const latest = (await getPosts()).slice(0, 3);
     width: 100%;
     aspect-ratio: 4 / 5;
     object-fit: cover;
-    object-position: 35% center;
+    object-position: center 20%;
     filter: grayscale(1) contrast(1.1);
     border-radius: var(--radius);
     transition: filter 0.6s;

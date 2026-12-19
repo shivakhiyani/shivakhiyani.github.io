@@ -8,8 +8,8 @@ export const site = {
     'Marine engineer turned crypto data builder. I build data pipelines and trading systems for digital asset markets.',
   location: 'Boston, MA',
   email: 'khiyani.s@northeastern.edu',
-  // Hero portrait (shown in black & white). Swap to /images/portrait.jpg once added.
-  heroImage: { src: '/images/ship.jpg', alt: 'A crude oil tanker at anchor on calm water', caption: 'Fig. 01 · Where it started: the engine room' },
+  // Hero portrait (shown in black & white, color on hover).
+  heroImage: { src: '/images/portrait.jpg', alt: 'Shiva Khiyani outdoors under a blue sky', caption: 'Fig. 01 · Off the clock' },
 };
 
 export const socials = [
