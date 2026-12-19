@@ -180,7 +180,7 @@ export const skills = [
 export const beyond = [
   { title: 'Life at sea', body: 'I worked on 100+ machines, from firefighting systems and boiler plants to generators and pumps. Electrical or mechanical, mid-ocean you think fast, adapt and fix it yourself. Lots of DIY stories from those years.' },
   { title: 'Crypto, early', body: 'Security, speed and trustlessness hooked me, so I jumped in: arbitrage, yield farming, NFT trading and some wild conferences. Decentralization is still what drives me.' },
-  { title: 'Markets', body: 'Trading and investing are how I test ideas about market structure against reality.' },
+  { title: 'Thrill & adventure', body: 'F1, go-karting and surfing. Anything with speed, a little risk and something new to learn.' },
 ];
 
 // Travel: places visited and a photo gallery. Photos are shown in this order.
