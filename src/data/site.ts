@@ -187,6 +187,7 @@ export const beyond = [
 export const travel = {
   places: ['Goa', 'Colorado', 'Europe', 'Maine', 'New York', 'Austin', 'San Diego'],
   photos: [
+    { src: '/images/travel/europe-surf.jpg', place: 'Europe', alt: 'A group surf lesson on a beach beneath sandstone cliffs', feature: true },
     { src: '/images/travel/colorado.jpg', place: 'Colorado', alt: 'Shiva snowshoeing on a snowy ridge with mountains behind' },
     { src: '/images/travel/europe.jpg', place: 'Europe', alt: 'An Atlantic coastline under a blue sky' },
     { src: '/images/travel/europe-bowl.jpg', place: 'Europe', alt: 'A smoothie bowl with fruit on a wooden cafe table' },
