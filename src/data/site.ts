@@ -4,9 +4,9 @@
 export const site = {
   name: 'Shiva Khiyani',
   role: 'Data Product Manager @ Lukka',
-  tagline: ['Curious', 'by nature'],
+  tagline: ['Hard problems,', 'simple fixes'],
   description:
-    'Curious by nature. Marine engineer turned Data Product Manager at Lukka, building the market data institutions trade on.',
+    'Hard problems, simple fixes. Marine engineer turned Data Product Manager at Lukka, building the market data institutions trade on.',
   location: 'Boston, MA',
   email: 'khiyani.s@northeastern.edu',
   heroImage: { src: '/images/portrait.jpg', alt: 'Shiva Khiyani outdoors under a blue sky' },
