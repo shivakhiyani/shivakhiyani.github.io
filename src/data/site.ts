@@ -36,7 +36,7 @@ export const journey = [
   {
     when: 'Early days',
     title: 'Taking machines apart',
-    body: 'Not always knowing how to put them back together, but always curious about how things worked.',
+    body: "Summers at my uncle's computer repair shop. At home, the bike, TV, microwave and washing machine were all fair game. I just had to see what was under the hood.",
   },
   {
     when: '2016',
@@ -175,6 +175,14 @@ export const skills = [
   { group: 'Cloud', items: ['AWS S3', 'Glue', 'Lambda', 'Data lakes', 'Real-time & batch'] },
   { group: 'AI & agents', items: ['Claude Code', 'MCP servers', 'Prompt engineering', 'LLM validation', 'Agent workflows'] },
   { group: 'Analytics', items: ['Excel', 'Tableau', 'QuickSight', 'Grafana'] },
+];
+
+// Early-days anecdotes, shown as cards on the About page.
+export const earlyDays = [
+  { title: 'The repair shop', body: "Summer assistant at my uncle's computer and printer repair shop: fixing hardware and software problems and assembling PCs." },
+  { title: 'Under the hood', body: 'Bike, computer, microwave, TV, washing machine. If it had screws, I opened it up to see how it worked.' },
+  { title: 'Driving at 14', body: 'Taught myself to drive a car at 14.' },
+  { title: 'The free pizza', body: 'Spotted a bug in a pizza website and ordered a free pizza. My first bug hunt.' },
 ];
 
 export const beyond = [

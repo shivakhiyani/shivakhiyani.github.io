@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { site, skills } from '../data/site';
+import { site, skills, earlyDays } from '../data/site';
 ---
 <Base title="About" description="From marine engineer to crypto data engineer: the long version.">
   <section class="wrap page">
@@ -17,7 +17,17 @@ import { site, skills } from '../data/site';
         A self-driven technologist whose path runs from taking machines apart, to ship engine rooms,
         to managing crypto market-data products.
       </p>
-      <p>I started by taking apart machines as a teenager. I didn't always know how to put them back together, but I was always curious about how things worked. That same mindset led me to the high seas, where I worked as a marine engineer keeping massive ship engines running across oceans.</p>
+      <p>I've always needed to know how things work. I wasn't always trying to fix something. I just wanted to see what was under the hood, watch how it worked, and learn. A few early experiments:</p>
+    </div>
+
+    <ul class="early">
+      {earlyDays.map((e) => (
+        <li class="card"><h3>{e.title}</h3><p>{e.body}</p></li>
+      ))}
+    </ul>
+
+    <div class="prose">
+      <p>That same mindset led me to the high seas, where I worked as a marine engineer keeping massive ship engines running across oceans.</p>
       <figure class="sea">
         <img src="/images/ship.jpg" alt="A crude oil tanker at anchor on calm water" width="600" height="450" loading="lazy" />
         <figcaption>Where it started: life in the engine room</figcaption>
@@ -42,6 +52,10 @@ import { site, skills } from '../data/site';
   .page { padding-block: clamp(3rem, 8vw, 6rem); }
   .head { display: flex; justify-content: space-between; align-items: end; gap: 2rem; flex-wrap: wrap; margin-bottom: 3rem; }
   .head img { width: 12rem; aspect-ratio: 1; object-fit: cover; object-position: center 25%; border-radius: 50%; }
+  .early { list-style: none; padding: 0; margin: 2rem 0 2.5rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; max-width: var(--prose); }
+  .early .card { padding: 1.25rem 1.4rem; }
+  .early h3 { font-size: 1.125rem; margin-bottom: 0.35rem; }
+  .early p { margin: 0; color: var(--muted); font-size: 0.9375rem; }
   .sea { margin: 2.5rem 0; }
   .sea img { width: 100%; border-radius: var(--radius); }
   .sea figcaption { font: 0.75rem var(--font-mono); color: var(--muted); margin-top: 0.75rem; }
