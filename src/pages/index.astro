@@ -54,20 +54,19 @@ const featured = projects.filter((p) => p.featured).slice(0, 3);
   </section>
 
   <section class="section wrap">
-    <p class="eyebrow"><span class="num">03</span> Travel · {travel.year}</p>
-    <div class="section-head"><h2>A year of going places.</h2></div>
-    <ol class="trips">
-      {travel.trips.map((t) => (
-        <li class:list={['trip', { photo: t.image }]}>
-          {t.image && <img src={t.image.src} alt={t.image.alt} width="800" height="1000" loading="lazy" />}
-          <div class="trip-text">
-            <span class="trip-when">{t.when}</span>
-            <h3>{t.place}</h3>
-            <p>{t.note}</p>
-          </div>
+    <p class="eyebrow"><span class="num">03</span> Travel</p>
+    <div class="section-head">
+      <h2>Travel</h2>
+      <p class="places">{travel.places.join(' · ')}</p>
+    </div>
+    <ul class="gallery">
+      {travel.photos.map((ph) => (
+        <li>
+          <img src={ph.src} alt={ph.alt} loading="lazy" />
+          <span>{ph.place}</span>
         </li>
       ))}
-    </ol>
+    </ul>
   </section>
 
   <section class="section wrap">
@@ -129,22 +128,17 @@ const featured = projects.filter((p) => p.featured).slice(0, 3);
   .timeline h3 { margin-bottom: 0.35rem; }
   .timeline p { margin: 0; color: var(--muted); max-width: var(--prose); }
 
-  .trips { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
-  .trip {
-    position: relative; overflow: hidden; border-radius: var(--radius);
-    border: 1px solid var(--line); background: var(--surface);
-    min-height: 24rem; display: flex; align-items: flex-end;
+  .places { margin: 0; font: 500 0.8125rem var(--font-mono); color: var(--muted); letter-spacing: 0.04em; }
+  .gallery { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+  .gallery li { position: relative; overflow: hidden; border-radius: var(--radius); aspect-ratio: 4 / 5; }
+  .gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s; }
+  .gallery li:hover img { transform: scale(1.03); }
+  .gallery span {
+    position: absolute; left: 0.75rem; bottom: 0.75rem;
+    font: 500 0.75rem var(--font-mono); text-transform: uppercase; letter-spacing: 0.1em;
+    color: #fff; background: rgb(0 0 0 / 0.45); padding: 0.35rem 0.6rem; border-radius: 999px;
+    backdrop-filter: blur(4px);
   }
-  .trip.photo { border: 0; }
-  .trip img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s; }
-  .trip.photo:hover img { transform: scale(1.03); }
-  .trip-text { position: relative; padding: 1.5rem; }
-  .trip.photo .trip-text { color: #fff; background: linear-gradient(transparent, rgb(0 0 0 / 0.65)); width: 100%; padding-top: 4rem; }
-  .trip.photo .trip-text p { color: rgb(255 255 255 / 0.85); }
-  .trip-when { font: 500 0.75rem var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent-ink); }
-  .trip.photo .trip-when { color: #ffc27a; }
-  .trip h3 { margin: 0.4rem 0 0.35rem; font-size: 1.5rem; }
-  .trip p { margin: 0; color: var(--muted); font-size: 0.9375rem; }
   .beyond-wrap { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
   .beyond { display: grid; gap: 2rem; }
   .kart img { aspect-ratio: 700 / 588; object-fit: cover; }
@@ -155,6 +149,6 @@ const featured = projects.filter((p) => p.featured).slice(0, 3);
     figure img { aspect-ratio: 16 / 10; }
     .timeline li { grid-template-columns: 1fr; gap: 0.5rem; }
     .beyond-wrap { grid-template-columns: minmax(0, 1fr); }
-    .trips { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
 </style>

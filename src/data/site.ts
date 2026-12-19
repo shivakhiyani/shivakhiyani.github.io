@@ -183,26 +183,15 @@ export const beyond = [
   { title: 'Markets', body: 'Trading and investing are how I test ideas about market structure against reality.' },
 ];
 
-// 2026 travel log. Add `image` to a stop to show a photo on its card.
-export type Trip = { when: string; place: string; note: string; image?: { src: string; alt: string } };
-export const travel: { year: string; trips: Trip[] } = {
-  year: '2026',
-  trips: [
-    { when: 'Jan', place: 'Goa, India', note: 'Started the year in India, on the beaches of Goa.' },
-    {
-      when: 'Feb',
-      place: 'Colorado',
-      note: 'Denver, hot springs and snowshoeing in the Rockies.',
-      image: { src: '/images/travel/colorado.jpg', alt: 'Shiva snowshoeing on a snowy ridge with mountains behind' },
-    },
-    {
-      when: 'Apr',
-      place: 'Europe',
-      note: 'Spring in Europe, including the Atlantic coast of Portugal.',
-      image: { src: '/images/travel/europe.jpg', alt: 'The Atlantic coastline of Portugal under a blue sky' },
-    },
-    { when: 'May', place: 'Maine & New York', note: 'New England coast, then the city.' },
-    { when: 'Fall', place: 'Austin, Texas', note: 'Autumn in Austin.' },
-    { when: 'Dec', place: 'San Diego', note: 'Closing out the year on the Pacific.' },
+// Travel: places visited and a photo gallery. Photos are shown in this order.
+export const travel = {
+  places: ['Goa', 'Colorado', 'Europe', 'Maine', 'New York', 'Austin', 'San Diego'],
+  photos: [
+    { src: '/images/travel/colorado.jpg', place: 'Colorado', alt: 'Shiva snowshoeing on a snowy ridge with mountains behind' },
+    { src: '/images/travel/europe.jpg', place: 'Europe', alt: 'An Atlantic coastline under a blue sky' },
+    { src: '/images/travel/europe-bowl.jpg', place: 'Europe', alt: 'A smoothie bowl with fruit on a wooden cafe table' },
+    { src: '/images/travel/europe-cliffs.jpg', place: 'Europe', alt: 'Green clifftops above the ocean at golden hour' },
+    { src: '/images/travel/europe-chess.jpg', place: 'Europe', alt: 'A wooden chess set mid-game on a cafe table' },
+    { src: '/images/travel/boston-chocolate.jpg', place: 'Boston', alt: 'A cup of hot chocolate on a marble table in a cafe' },
   ],
 };
